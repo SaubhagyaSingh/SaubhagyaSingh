@@ -51,8 +51,4 @@
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=saubhagyasingh&show_icons=true&locale=en&layout=compact" alt="saubhagyasingh" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=saubhagyasingh&show_icons=true&locale=en" alt="saubhagyasingh" /></p>
-
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=saubhagyasingh&" alt="saubhagyasingh" /></p>
